@@ -1,16 +1,14 @@
-## Hi there 👋
+# Andres Smith
 
-<!--
-**AndresESmith/AndresESmith** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+High school student interested in computer engineering and in building
+systems that are tested and reliable.
 
-Here are some ideas to get you started:
+## What I'm working on
+- **GPU power-limit study:** how an RX 9070's power limit affects benchmark
+  score and performance per watt → [gpu-power-limit-study](https://github.com/AndresESmith/gpu-power-limit-study)
+- **LeetCode 75:** practicing algorithms and Big-O analysis in Python
+- **Next:** lower-level programming and microcontrollers
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Python (pandas, Matplotlib) · Git/GitHub · hardware benchmarking ·
+data analysis · soldering and robotics basics
